@@ -9,5 +9,6 @@ Para el desarrollo de la simulación fue necesario conocer el funcionamiento de 
 ![WhatsApp Image 2022-09-29 at 5 32 38 AM](https://user-images.githubusercontent.com/48248954/193013135-314544a5-701c-45e0-a776-016f39bd3d9d.jpeg)
 
 
-En el desarrollo del prototipo físico hubo una serie de retos entre los que estuvieron la capcidad de programar la tarjeta arduino 1 como si este fue un PLC y armar la estructura de hardware ya que cualquier error resulta ser más dificil de identificar y por ende, de corregir. Fue un desafío la integración de las herramientoas nuevas y el aprender a hacer las cosas por otro camino fuera de lo convencional, fue una experiencia gratificante y retadora que conllevo un logro con multiples conocimentos adquiridos.
+En el desarrollo del prototipo físico hubo una serie de retos entre los que estuvieron la capacidad de programar la tarjeta arduino 1 como si este fuera un PLC y armar la estructura de hardware ya que cualquier error resulta ser más dificil de identificar y por ende, de corregir. Fue un desafío la integración de las herramientas nuevas y el aprender a hacer las cosas por otro camino fuera de lo convencional (programar directamente en arduino), fue una experiencia gratificante y retadora que conllevo un logro con multiples conocimentos adquiridos.
 
+![WhatsApp Image 2022-09-29 at 6 26 17 AM](https://user-images.githubusercontent.com/48248954/193020945-d6bfc968-6cc0-43c7-86d8-30dcdf677b4b.jpeg)
