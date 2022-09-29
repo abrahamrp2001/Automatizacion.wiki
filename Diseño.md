@@ -28,3 +28,5 @@ Inicialmente para diseñar de forma acertada una solución es necesario conocer 
 Con esta información se procedió al diseño de una simulación usando Codesys que representa el proceso. Posterior al diseño y simulación se procedió a implementar multiplés herramientas de este software para que se hiciera m+as evidente y comprensible el comportamiento del sistema en los diferentes estados. El diseño de control y automatización se hizo por 2 caminos, uno de forma virtual usando el tiempo como variable de control asignando varoles que se encuentran en el promedio que tarda un vehículo en cada parte del proceso en el mundo real y el segundo con el uso de sensores en la versión que se implementó en un prototipo físico y funciona
 
 ![WhatsApp Image 2022-09-29 at 5 42 29 AM](https://user-images.githubusercontent.com/48248954/193013164-1810bc03-bf0c-49c6-ada5-fa94c3538c7f.jpeg)
+
+![WhatsApp Image 2022-09-29 at 6 43 44 AM](https://user-images.githubusercontent.com/48248954/193062414-7952cccc-af2e-4375-a0d5-d567c83667ed.jpeg)
