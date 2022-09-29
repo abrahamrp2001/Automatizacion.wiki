@@ -12,3 +12,10 @@ Para el desarrollo de la simulación fue necesario conocer el funcionamiento de 
 En el desarrollo del prototipo físico hubo una serie de retos entre los que estuvieron la capacidad de programar la tarjeta arduino 1 como si este fuera un PLC y armar la estructura de hardware ya que cualquier error resulta ser más dificil de identificar y por ende, de corregir. Fue un desafío la integración de las herramientas nuevas y el aprender a hacer las cosas por otro camino fuera de lo convencional (programar directamente en arduino), fue una experiencia gratificante y retadora que conllevo un logro con multiples conocimentos adquiridos.
 
 ![WhatsApp Image 2022-09-29 at 6 26 17 AM](https://user-images.githubusercontent.com/48248954/193020945-d6bfc968-6cc0-43c7-86d8-30dcdf677b4b.jpeg)
+
+![WhatsApp Image 2022-09-29 at 6 43 44 AM](https://user-images.githubusercontent.com/48248954/193062109-84eb6415-a63d-48ad-8542-1d96bd350dbd.jpeg)
+
+![WhatsApp Image 2022-09-29 at 6 44 44 AM](https://user-images.githubusercontent.com/48248954/193062131-ad1a4c10-282c-45f5-8183-11ac2ef103da.jpeg)
+
+![WhatsApp Image 2022-09-29 at 6 44 44 AM (1)](https://user-images.githubusercontent.com/48248954/193062152-90875e2e-a323-4955-957a-3d1862f8d8ca.jpeg)
+
