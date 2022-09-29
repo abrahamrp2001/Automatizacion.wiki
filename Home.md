@@ -25,5 +25,7 @@ Juan Manuel Aranda Lopez King
 
 
 Universidad de La Sabana 
+
 Chía - Cundinamarca
+
 2022-2.   
