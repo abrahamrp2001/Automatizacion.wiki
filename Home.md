@@ -1,32 +1,34 @@
 
 
  
+***
+
 ![image](https://user-images.githubusercontent.com/48248954/192933837-6f84c9b4-fe9a-438b-afea-b774521a514c.png)
 
  
-Automatización y control ded procesos
+                                         Automatización y control ded procesos
 
-Parcial 2
-
-
-Nombre:
-
-Andres Afanador Salazar
-
-Abraham Ramirez Pulido
-
-Nicolas Suarez Vargas
+                                         Parcial 2
 
 
+                                         Nombre:
 
-Profesor:
+                                         Andres Afanador Salazar
 
-Juan Manuel Aranda Lopez King
+                                         Abraham Ramirez Pulido
+
+                                         Nicolas Suarez Vargas
 
 
 
-Universidad de La Sabana 
+                                         Profesor:
 
-Chía - Cundinamarca
+                                         Juan Manuel Aranda Lopez King
 
-2022-2.   
+
+
+                                         Universidad de La Sabana 
+
+                                         Chía - Cundinamarca
+
+                                         2022-2.   
