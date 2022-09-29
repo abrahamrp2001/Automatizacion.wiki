@@ -11,14 +11,16 @@ Parcial 2
 Nombre:
 
 Andres Afanador Salazar
+
 Abraham Ramirez Pulido
+
 Nicolas Suarez Vargas
 
 
 
 Profesor:
 
-
+Juan Manuel Aranda Lopez King
 
 
 
