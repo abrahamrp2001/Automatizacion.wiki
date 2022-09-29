@@ -1,4 +1,4 @@
-Welcome to the Automatizacion wiki!
+
 
  
 ![image](https://user-images.githubusercontent.com/48248954/192933837-6f84c9b4-fe9a-438b-afea-b774521a514c.png)
