@@ -1,4 +1,5 @@
 Inicialmente para diseñar de forma acertada una solución es necesario conocer el proceso a detalle, es por esto que el primer paso fue la recolección y organización de la información con relación al acceso y sálida de vehículos de un parqueadero además de los requerimientos planteados en la solicitud de la empresa, en este apartado se identificaron y definieron:
+> Entrada
 > 1. Las variables del proceso:
 > >* Encendido/Apagado del sistema: Dará inicio y/o final al proceso
 > >* Reset: Devuleve el sistema a sus valores iniciales
