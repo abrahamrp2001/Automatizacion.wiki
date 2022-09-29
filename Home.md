@@ -1,38 +1,27 @@
 Welcome to the Automatizacion wiki!
 
-***
+ 
+![image](https://user-images.githubusercontent.com/48248954/192933837-6f84c9b4-fe9a-438b-afea-b774521a514c.png)
 
  
-Investigación de Operaciones 1
-Taller 1
+Automatización y control ded procesos
+Parcial 2
 
 
 Nombre:
 
-Hidalgo Garzon, David
-Martinez Marroquin, Juan Sebastian
-Nader Camargo, Jacobo
-Orbegozo Verdugo, Nicolas
-Ramirez Pulido, Abraham
-
+Andres Afanador Salazar
+Abraham Ramirez Pulido
+Nicolas Suarez Vargas
 
 
 
 Profesor:
-Alfonso Tullio Sarmiento Vasquez
+
 
 
 
 
 Universidad de La Sabana 
 Chía - Cundinamarca
-2021-2.   
-***
-
-***
-
-***
-
-***
-
-***
+2022-2.   
